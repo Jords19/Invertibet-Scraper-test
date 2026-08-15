@@ -1,0 +1,202 @@
+[
+    {
+        "partido": "Sevilla vs Rayo Vallecano",
+        "fecha": "2026-08-15",
+        "hora": "14:30",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.48,
+                "Empate": 2.98,
+                "Visita": 3.184
+            },
+            "Over_Under_2.5": {
+                "Over": 2.4,
+                "Under": 1.57
+            },
+            "BTTS": {
+                "Si": 1.96,
+                "No": 1.769
+            }
+        }
+    },
+    {
+        "partido": "Racing de Santander vs Villarreal",
+        "fecha": "2026-08-16",
+        "hora": "10:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 3.3,
+                "Empate": 3.56,
+                "Visita": 2.125
+            },
+            "Over_Under_2.5": {
+                "Over": 1.76,
+                "Under": 2.06
+            },
+            "BTTS": {
+                "Si": 1.61,
+                "No": 2.2
+            }
+        }
+    },
+    {
+        "partido": "RCD Espanyol vs Levante UD",
+        "fecha": "2026-08-16",
+        "hora": "12:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.06,
+                "Empate": 3.32,
+                "Visita": 3.74
+            },
+            "Over_Under_2.5": {
+                "Over": 2.184,
+                "Under": 1.68
+            },
+            "BTTS": {
+                "Si": 1.9,
+                "No": 1.82
+            }
+        }
+    },
+    {
+        "partido": "Locales vs Visitantes",
+        "fecha": "2026-08-16",
+        "hora": "10:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.184,
+                "Empate": 4.815,
+                "Visita": 2.311
+            },
+            "Over_Under_2.5": {
+                "Over": 1.075,
+                "Under": 8.1
+            },
+            "BTTS": {
+                "Si": 1.123,
+                "No": 5.41
+            }
+        }
+    },
+    {
+        "partido": "Deportivo de La Coruña vs Elche",
+        "fecha": "2026-08-17",
+        "hora": "14:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.35,
+                "Empate": 3.04,
+                "Visita": 3.34
+            },
+            "Over_Under_2.5": {
+                "Over": 2.296,
+                "Under": 1.62
+            },
+            "BTTS": {
+                "Si": 1.9,
+                "No": 1.82
+            }
+        }
+    },
+    {
+        "partido": "Atlético de Madrid vs Málaga",
+        "fecha": "2026-08-19",
+        "hora": "14:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 1.285,
+                "Empate": 5.4,
+                "Visita": 11
+            },
+            "Over_Under_2.5": {
+                "Over": 1.73,
+                "Under": 2.11
+            },
+            "BTTS": {
+                "Si": 2.19,
+                "No": 1.616
+            }
+        }
+    },
+    {
+        "partido": "Rayo Vallecano vs Deportivo Alavés",
+        "fecha": "2026-08-20",
+        "hora": "14:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.227,
+                "Empate": 3.25,
+                "Visita": 3.86
+            },
+            "Over_Under_2.5": {
+                "Over": 2.61,
+                "Under": 1.42
+            },
+            "BTTS": {
+                "Si": 2.21,
+                "No": 1.606
+            }
+        }
+    },
+    {
+        "partido": "Real Betis vs Real Sociedad",
+        "fecha": "2026-08-21",
+        "hora": "14:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.1,
+                "Empate": 3.42,
+                "Visita": 3.5
+            },
+            "Over_Under_2.5": {
+                "Over": 2.11,
+                "Under": 1.73
+            },
+            "BTTS": {
+                "Si": 1.85,
+                "No": 1.871
+            }
+        }
+    },
+    {
+        "partido": "Athletic Club vs Sevilla",
+        "fecha": "2026-08-22",
+        "hora": "10:00",
+        "cuotas": {
+            "1X2": {
+                "Local": 1.725,
+                "Empate": 3.64,
+                "Visita": 5
+            },
+            "Over_Under_2.5": {
+                "Over": 2.2,
+                "Under": 1.67
+            },
+            "BTTS": {
+                "Si": 2.04,
+                "No": 1.708
+            }
+        }
+    },
+    {
+        "partido": "Valencia CF vs Celta de Vigo",
+        "fecha": "2026-08-22",
+        "hora": "12:30",
+        "cuotas": {
+            "1X2": {
+                "Local": 2.13,
+                "Empate": 3.36,
+                "Visita": 3.48
+            },
+            "Over_Under_2.5": {
+                "Over": 2.184,
+                "Under": 1.68
+            },
+            "BTTS": {
+                "Si": 1.89,
+                "No": 1.83
+            }
+        }
+    }
+]
